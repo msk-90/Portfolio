@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="746" viewBox="0 0 1600 746" fill="none">
+  <rect width="1600" height="746" fill="#F7F9FC"/>
+  <rect width="1600" height="60" fill="#FFFFFF"/>
+  <path d="M0 59.5H1600M239.5 60V746" stroke="#DDE5EF"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="188" y="36" font-size="24">👨</text><text x="218" y="36" font-size="24">💼</text>
+    <text x="257" y="35" fill="#101828" font-size="20" font-weight="700">HireHub</text>
+    <rect x="648" y="8" width="97" height="38" rx="7" fill="#EFF6FF"/>
+    <text x="660" y="32" fill="#2563EB" font-size="14">Dashboard</text>
+    <text x="761" y="32" fill="#334155" font-size="14">Jobs</text>
+    <text x="822" y="32" fill="#334155" font-size="14">Candidates</text>
+    <circle cx="1257" cy="27" r="16" fill="#DBEAFE"/><text x="1252" y="32" fill="#2563EB" font-size="14" font-weight="700">S</text>
+    <text x="1281" y="32" fill="#334155" font-size="14">Saad</text><text x="1347" y="32" fill="#64748B" font-size="14">Logout</text>
+    <rect x="8" y="76" width="223" height="44" rx="8" fill="#EFF6FF"/>
+    <text x="22" y="106" font-size="21">📊</text><text x="56" y="104" fill="#2563EB" font-size="14">Dashboard</text>
+    <text x="22" y="153" font-size="21">💼</text><text x="56" y="151" fill="#334155" font-size="14">Jobs</text>
+    <text x="22" y="204" font-size="21">👥</text><text x="56" y="202" fill="#334155" font-size="14">Candidates</text>
+    <text x="22" y="255" font-size="21">👤</text><text x="56" y="253" fill="#334155" font-size="14">Profile</text>
+    <text x="304" y="108" fill="#101828" font-size="25" font-weight="700">Welcome back, Saad 👋</text>
+    <text x="304" y="138" fill="#64748B" font-size="16">Here's what's happening with your hiring pipeline.</text>
+    <g>
+      <rect x="305" y="168" width="292" height="98" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+      <text x="326" y="202" fill="#64748B" font-size="14">Active Jobs</text><text x="326" y="238" fill="#0F172A" font-size="25" font-weight="700">12</text>
+      <rect x="536" y="197" width="40" height="40" rx="8" fill="#EFF6FF"/><text x="544" y="225" font-size="23">💼</text>
+      <rect x="613" y="168" width="292" height="98" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+      <text x="634" y="202" fill="#64748B" font-size="14">Total Applicants</text><text x="634" y="238" fill="#0F172A" font-size="25" font-weight="700">48</text>
+      <rect x="844" y="197" width="40" height="40" rx="8" fill="#F0FDF4"/><text x="851" y="225" font-size="23">👥</text>
+      <rect x="921" y="168" width="292" height="98" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+      <text x="942" y="202" fill="#64748B" font-size="14">Shortlisted</text><text x="942" y="238" fill="#0F172A" font-size="25" font-weight="700">15</text>
+      <rect x="1152" y="197" width="40" height="40" rx="8" fill="#FFFBEB"/><text x="1160" y="225" font-size="23">⭐</text>
+      <rect x="1229" y="168" width="292" height="98" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+      <text x="1250" y="202" fill="#64748B" font-size="14">Hired</text><text x="1250" y="238" fill="#0F172A" font-size="25" font-weight="700">5</text>
+      <rect x="1460" y="197" width="40" height="40" rx="8" fill="#FAF5FF"/><text x="1468" y="225" font-size="23">✅</text>
+    </g>
+    <rect x="305" y="291" width="1216" height="276" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+    <text x="330" y="336" fill="#101828" font-size="18" font-weight="700">Recent Applications</text>
+    <text x="346" y="386" fill="#64748B" font-size="14">Candidate</text><text x="610" y="386" fill="#64748B" font-size="14">Job</text>
+    <text x="991" y="386" fill="#64748B" font-size="14">Status</text><text x="1259" y="386" fill="#64748B" font-size="14">Applied</text>
+    <path d="M330 404H1496M330 450H1496M330 496H1496M330 542H1496" stroke="#E5EAF1"/>
+    <text x="346" y="434" fill="#334155" font-size="14">Ali Khan</text><text x="610" y="434" fill="#334155" font-size="14">Frontend Developer</text>
+    <rect x="991" y="417" width="83" height="21" rx="11" fill="#FEF3C7"/><text x="1002" y="432" fill="#B45309" font-size="12">Shortlisted</text><text x="1259" y="434" fill="#334155" font-size="14">2025-01-12</text>
+    <text x="346" y="480" fill="#334155" font-size="14">Sara Ahmed</text><text x="610" y="480" fill="#334155" font-size="14">Backend Engineer</text>
+    <rect x="991" y="463" width="64" height="21" rx="11" fill="#DBEAFE"/><text x="1002" y="478" fill="#2563EB" font-size="12">Applied</text><text x="1259" y="480" fill="#334155" font-size="14">2025-01-11</text>
+    <text x="346" y="526" fill="#334155" font-size="14">Bilal Raza</text><text x="610" y="526" fill="#334155" font-size="14">UI Designer</text>
+    <rect x="991" y="509" width="73" height="21" rx="11" fill="#F3E8FF"/><text x="1002" y="524" fill="#9333EA" font-size="12">Interview</text><text x="1259" y="526" fill="#334155" font-size="14">2025-01-10</text>
+    <text x="785" y="628" fill="#94A3B8" font-size="12">© 2026 HireHub · Built with MERN + Tailwind</text>
+  </g>
+</svg>

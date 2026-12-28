@@ -1,4 +1,5 @@
 import marketWatchDashboard from "../assets/market-watch-dashboard.svg"
+import recruitmentDashboard from "../assets/recruitment-platform-dashboard.svg"
 
 export const projects = [
   {
@@ -88,7 +89,7 @@ export const projects = [
       "Notifications and recruiter notes on applications.",
       "Validated API requests, protected role-specific routes, and duplicate-application prevention."
     ],
-    screenshots: [],
+    screenshots: [{ src: recruitmentDashboard, alt: "HireHub recruitment platform dashboard with hiring metrics and recent applications", caption: "Recruiter dashboard showing jobs, applicants, and hiring pipeline statuses" }],
     github: "https://github.com/msk-90/recruitment-platform",
     demo: "",
   },
