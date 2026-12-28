@@ -134,12 +134,15 @@ img { display: block; max-width: 100%; }
 .inline-cta { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .inline-cta h2 { font-size: 24px; }
 .inline-cta .eyebrow { margin-bottom: 5px; }
-.skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.skills-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+.skills-grid .skill-card:nth-child(-n+3) { grid-column: span 2; }
+.skills-grid .skill-card:nth-child(n+4) { grid-column: span 3; }
 .skill-card { min-height: 190px; transition: transform .18s ease, box-shadow .18s ease; }
 .skill-card:hover { transform: translateY(-3px); box-shadow: 0 12px 25px #24385c0d; }
 .skill-card-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 19px; }
 .skill-icon { width: 40px; height: 40px; }
 .skill-card h2 { margin: 0; font-size: 16px; letter-spacing: -.2px; }
+.skill-card-description { min-height: 40px; margin: 0 0 14px; color: #68758d; font-size: 12px; line-height: 1.65; }
 .skill-note { max-width: 1160px; }
 .skill-note h2 { font-size: 25px; }
 .skill-note .body-copy { max-width: 600px; margin-bottom: 0; }
@@ -286,6 +289,7 @@ img { display: block; max-width: 100%; }
   .home-intro-grid { gap: 34px; }
   .feature-grid { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: 1fr 1fr; }
+  .skills-grid .skill-card { grid-column: auto; }
   .education-grid { grid-template-columns: 1fr 1fr; }
   .education-card { grid-row: auto; }
   .project-detail-layout { grid-template-columns: 1fr; }
@@ -321,6 +325,7 @@ img { display: block; max-width: 100%; }
   .about-layout { grid-template-columns: 1fr; gap: 27px; }
   .about-photo { width: min(100%, 340px); }
   .skills-grid,.education-grid,.contact-page-grid { grid-template-columns: 1fr; }
+  .skills-grid .skill-card { grid-column: auto; }
   .feature-grid { gap: 11px; }
   .detail-columns { grid-template-columns: 1fr; gap: 0; }
   .project-detail-preview { min-height: 190px; }
@@ -363,7 +368,7 @@ html[data-theme="dark"] .mern-strip { background: #0b1220; border-color: #202d43
 html[data-theme="dark"] .mern-strip-heading h2,html[data-theme="dark"] .technology-card h3 { color: #e7edf7; }
 html[data-theme="dark"] .technology-card,html[data-theme="dark"] .project-card,html[data-theme="dark"] .home-experience,html[data-theme="dark"] .feature-card,html[data-theme="dark"] .skill-card,html[data-theme="dark"] .experience-detail-card,html[data-theme="dark"] .education-card,html[data-theme="dark"] .achievement-panel,html[data-theme="dark"] .languages-panel,html[data-theme="dark"] .contact-details,html[data-theme="dark"] .contact-form,html[data-theme="dark"] .project-detail-aside { border-color: #2b3850; background: #121d30; box-shadow: 0 8px 24px #00000018; }
 html[data-theme="dark"] .technology-mark,html[data-theme="dark"] .experience-preview-icon,html[data-theme="dark"] .feature-icon,html[data-theme="dark"] .skill-icon,html[data-theme="dark"] .detail-icon { background: #1b2b48; color: #94b4ff; }
-html[data-theme="dark"] .technology-card p,html[data-theme="dark"] .feature-card p,html[data-theme="dark"] .project-summary,html[data-theme="dark"] .experience-facts,html[data-theme="dark"] .achievement-item p,html[data-theme="dark"] .detail-block p,html[data-theme="dark"] .detail-block li,html[data-theme="dark"] .project-link-placeholder { color: #a3aec1; }
+html[data-theme="dark"] .technology-card p,html[data-theme="dark"] .feature-card p,html[data-theme="dark"] .skill-card-description,html[data-theme="dark"] .project-summary,html[data-theme="dark"] .experience-facts,html[data-theme="dark"] .achievement-item p,html[data-theme="dark"] .detail-block p,html[data-theme="dark"] .detail-block li,html[data-theme="dark"] .project-link-placeholder { color: #a3aec1; }
 html[data-theme="dark"] .feature-card h2,html[data-theme="dark"] .experience-detail-card h2,html[data-theme="dark"] .experience-detail-card h3,html[data-theme="dark"] .editable-details h3,html[data-theme="dark"] .education-card h2,html[data-theme="dark"] .education-card h3,html[data-theme="dark"] .achievement-item h3,html[data-theme="dark"] .contact-details h2,html[data-theme="dark"] .contact-details b,html[data-theme="dark"] .detail-block h2,html[data-theme="dark"] .detail-block h3,html[data-theme="dark"] .project-detail-aside h2 { color: #e9eef8; }
 html[data-theme="dark"] .project-preview,html[data-theme="dark"] .project-detail-preview { border-color: #34415a; background: #0d1728; color: #9eabc0; }
 html[data-theme="dark"] .project-card-actions,html[data-theme="dark"] .detail-block,html[data-theme="dark"] .editable-details { border-color: #29364d; }
