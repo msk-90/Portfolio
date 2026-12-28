@@ -22,7 +22,7 @@ Create a production build with `npm run build`, then preview it with `npm run pr
 - `/education` Education and achievements
 - `/contact` Contact
 
-The GitHub Actions workflow builds the site and publishes it to GitHub Pages when changes are pushed to `main`. It copies the app entry point to `404.html` so React Router routes continue to work on direct visits and refreshes. Vite is configured for the repository path `/Portfolio/`.
+The GitHub Actions workflow builds the site and publishes it to GitHub Pages when changes are pushed to `main`. It copies the app entry point to `404.html` so React Router routes continue to work on direct visits and refreshes. The GitHub Pages build uses the repository path `/Portfolio/`; local builds use `/`.
 
 The shared navbar includes a light/dark theme toggle. The selected theme is saved in browser storage and restored on the next visit.
 
